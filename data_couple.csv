@@ -1,0 +1,35 @@
+no,nama_paket_bundling,harga_sewa_per_hari,list_produk
+1,Paket Camping Bersamamu,210000,Tenda kapasitas 2 orang | Tas carrier 60L | Sleeping bag 2 pasang | Matras 2 pasang | Cooking set | Flysheet | Tiang flysheet | Pasak 1 set | Headlamp 2 pasang | Lampu tenda | Kursi lipat 2 pasang | Meja lipat | Tracking pole 2 pasang | Hydro pack
+2,Paket Summit Bersamamu,195000,Tas carrier 45L | Sepatu outdoor 2 pasang | Jaket outdoor (windbreaker / puffer) 2 pasang | Headlamp 2 pasang | Tracking pole 2 pasang | Hydro pack | Sarung tangan 2 pasang | Kacamata gunung 2 biji | Topi gunung 2 biji
+
+# --- Paket 1 ---
+no_1 = 1
+nama_paket_bundling_1 = "Paket Camping Mini Family"
+harga_sewa_per_hari_1 = 250000
+list_produk_1 = "Tenda kapasitas 4 orang"
+list_produk_1 += " | Sleeping bag 4 pcs"
+list_produk_1 += " | Matras 4 pcs"
+list_produk_1 += " | Cooking set"
+list_produk_1 += " | Flysheet 1 pcs"
+list_produk_1 += " | Tiang flysheet 1 set"
+list_produk_1 += " | Pasak 1 set"
+list_produk_1 += " | Headlamp 4 pcs"
+list_produk_1 += " | Lampu tenda 1 pcs"
+list_produk_1 += " | Kursi lipat 4 pcs"
+list_produk_1 += " | Meja lipat 1 pcs"
+
+# --- Paket 2 ---
+no_2 = 2
+nama_paket_bundling_2 = "Paket Camping Big Family"
+harga_sewa_per_hari_2 = 350000
+list_produk_2 = "Tenda kapasitas 6 orang"
+list_produk_2 += " | Sleeping bag 6 pcs"
+list_produk_2 += " | Matras 6 pcs"
+list_produk_2 += " | Cooking set"
+list_produk_2 += " | Flysheet 1 pcs"
+list_produk_2 += " | Tiang flysheet 1 set"
+list_produk_2 += " | Pasak 1 set"
+list_produk_2 += " | Headlamp 6 pcs"
+list_produk_2 += " | Lampu tenda 1 pcs"
+list_produk_2 += " | Kursi lipat 6 pcs"
+list_produk_2 += " | Meja lipat 2 pcs"
